@@ -2,6 +2,23 @@
 
 Laboratório pessoal para experimentos, testes e validações/certificações.
 
+## Ambiente instalado
+
+| Ferramenta | Versão | Uso |
+|---|---|---|
+| Git | 2.55 | controle de versão |
+| GitHub CLI (`gh`) | 2.102 | integração GitHub (autenticado como `ebiossanto`) |
+| Python | 3.13.15 | scripts e experimentos |
+| uv | 0.13.1 | gerenciador de pacotes/venvs Python (rápido) |
+| Node.js | 24.20 (LTS) | scripts e MCP |
+| npm | 11.19 | pacotes Node |
+| PowerShell | 7.6.7 | automação |
+| VS Code | 1.141 | edição |
+| ripgrep (`rg`) | 15.2 | busca rápida em arquivos |
+| 7-Zip portátil | — | compactação (em `D:\lab\ferramentas\7zip`) |
+
+**MCP configurado:** Playwright (automação de navegador para testes web).
+
 ## Como este lab é organizado
 
 - **Código e documentos** ficam aqui (`Documents\Projeto Padrão`) — sincronizados/versados com Git.

@@ -1,6 +1,11 @@
 # Status do laboratório: espaço em disco, ferramentas instaladas, integrações.
 $ErrorActionPreference = 'SilentlyContinue'
 
+# Renova o PATH a partir do registro (máquina + usuário) para ver ferramentas recém-instaladas
+$machinePath = [Environment]::GetEnvironmentVariable('Path', 'Machine')
+$userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
+$env:Path = "$machinePath;$userPath"
+
 Write-Host "=== ARMAZENAMENTO ==="
 Get-PSDrive -PSProvider FileSystem |
     Where-Object { $_.Name -in @('C','D','F') } |
