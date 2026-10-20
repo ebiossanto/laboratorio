@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- Dados pesados (vivem em D:\lab, nunca no repo) ---
+datasets/
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.npy
+*.npz
+
+# --- Artefatos grandes ---
+artefatos/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- Segredos ---
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# --- Sistema/Editor ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
